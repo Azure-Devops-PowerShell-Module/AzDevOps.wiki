@@ -8,7 +8,7 @@
 
 ***
 
-### [[Modules|modules]]
+### [[MODULES|modules]]
 * ### [[AzDevOps|modules#azdevops]]
 * ### [[Authentication|modules#automation]]
 * ### [[Operations|modules#operations]]
