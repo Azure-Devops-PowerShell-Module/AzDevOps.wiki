@@ -9,9 +9,5 @@
 ***
 
 ### [[MODULES|modules]]
-* ### [[AzDevOps|modules#azdevops]]
-* ### [[Authentication|modules#automation]]
-* ### [[Operations|modules#operations]]
-* ### [[Processes|modules#processes]]
-* ### [[Projects|modules#projects]]
-* ### [[Teams|modules#teams]]
+* ### [[Core|modules#core]]
+* ### [[Build|modules#build]]
