@@ -4,4 +4,24 @@ The Azure DevOps PowerShell Module is composed of several nested modules, these 
 
 ## Core
 
+An Azure Devops Organization has one or more Projects, where each Project has one or more Teams that carry out work within that Project. The Core Module gives you access to some tasks that could make managing from the command-line a much easier process.
+
+### Common Tasks
+
+#### Working with Projects
+* Get a list of Projects in an Organization
+* Create a new Project
+* Modify a Project
+* Get a list of available Processes for a Project
+#### Working with Teams
+* Get a list of Teams associated with a Project
+* Get a list of Members assigned to a Team
+
 ## Build
+
+#### Working with Builds
+* Get a list of Builds
+* View a given Build's log output
+* Queue a build
+### Working with Definitions
+* Get a list of available Definitions
